@@ -14,12 +14,14 @@ from typing import Dict, Type, Optional
 from application.parsers.parser_strategy import ParserStrategy
 from application.parsers.rkg_parser_strategy import RkgParserStrategy
 from application.parsers.rksys_parser_strategy import RksysParserStrategy
+from application.parsers.txt_parser_strategy import TxtParserStrategy
 from application.parsers.zip_parser_strategy import ZipParserStrategy
 
 EXTENSION_STRATEGIES: Dict[str, Type[ParserStrategy]] = {
     "rkg":   RkgParserStrategy,
     "dat":   RksysParserStrategy,
     "zip":   ZipParserStrategy,
+    "txt":   TxtParserStrategy,
 }
 
 def get_strategy_cls(ext: str) -> Optional[Type[ParserStrategy]]:

@@ -218,6 +218,15 @@ class ZipFile(SubmissionFile):
         self.run_time = 0.0  # no run time available
 
 
+class TxtFile(SubmissionFile):
+    """
+    Represents a .txt file.
+    """
+    def __init__(self, path: str, uploaded_at: int):
+        super().__init__(path, uploaded_at)
+        self.run_time = 0.0  # no run time available
+
+
 class User:
     """
     Domain model for a Discord user
